@@ -4,18 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jon Guse | Portfolio</title>
-  <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">Jon Guse</a>
+      <div class="navbar-nav">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#storymap">StoryMap</a>
+      </div>
+    </div>
+  </nav>
+
   <div class="container py-5">
     <h1>Jon Guse</h1>
     <p class="lead">Cartography & GIS Portfolio</p>
     <hr>
-    <p>I’m a student interested in urban planning and GIS, with a focus on how cities grow and how we can plan development that works better with the landscape.</p>
 
-    <h2 class="mt-5">StoryMap</h2>
-    <iframe src="https://storymaps.arcgis.com/stories/398f51910a044d48b37e1802878659a0" width="100%" height="500px" frameborder="0" allowfullscreen allow="geolocation"></iframe>
+    <!-- About Section -->
+    <section id="about">
+      <h2 class="mt-4">About</h2>
+      <p>I’m a student interested in urban planning and GIS, with a focus on how cities grow and how we can plan development that works better with the landscape.</p>
+    </section>
+
+    <!-- StoryMap Section -->
+    <section id="storymap">
+      <h2 class="mt-5">StoryMap</h2>
+      <iframe src="https://storymaps.arcgis.com/stories/398f51910a044d48b37e1802878659a0" width="100%" height="500px" frameborder="0" allowfullscreen allow="geolocation"></iframe>
+    </section>
   </div>
 </body>
 </html>
