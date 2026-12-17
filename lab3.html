@@ -70,18 +70,21 @@
   <p>Moving between scales changes what is legible. What appears as a clear pattern from above becomes a sequence of specific experiences at street level. Both views are necessary to understand the place.</p>
 
   <div class="map-section">
-  <!-- Interactive Map -->
+  <!-- Interactive Tileset -->
 <div class="map-section">
-  <h2>Interactive Map</h2>
+  <h2>Interactive Tileset</h2>
   <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
   <div id="map" style="height: 600px; width: 100%; border-radius: 8px;"></div>
 </div>
 
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet" />
 <script>
-  const map = L.map('map').setView([43.073, -89.401], 10);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
+  mapboxgl.accessToken = 'pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ3ZXp4czAxaXoyeG83aXUzbHVoMGkifQ.y9mLuyu1YtnAh3jUJ6eNzg';
+  const map = new mapboxgl.Map({
+    container: 'map',
+    style: 'mapbox://styles/mapbox/streets-v12',
+    center: [-89.401, 43.073],
+    zoom: 10
+  });
 </script>
