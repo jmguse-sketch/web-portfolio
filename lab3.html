@@ -69,20 +69,19 @@
 
   <p>Moving between scales changes what is legible. What appears as a clear pattern from above becomes a sequence of specific experiences at street level. Both views are necessary to understand the place.</p>
 
-  <!-- Interactive Tileset at the bottom -->
-  <div class="map-section">
-    <h2>Interactive Tileset</h2>
-    <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
-   <iframe
-  src="https://api.mapbox.com/styles/v1/jmguse/cmwsiodu301hb01rw6tfa2xmj.html?title=false&access_token=pk.YOUR_NEW_TOKEN_HERE&zoomwheel=false#10/43.073/-89.401"
-  ...
-<iframe
-      src="https://api.mapbox.com/styles/v1/mapbox/streets-v12.html?title=false&access_token=pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ3ZXp4czAxaXoyeG83aXUzbHVoMGkifQ.y9mLuyu1YtnAh3jUJ6eNzg&zoomwheel=false#10/43.073/-89.401"
-      title="Interactive Madison Map"
-      allowfullscreen>
-    </iframe>
-  </div>
+  <!-- Interactive Map -->
+<div class="map-section">
+  <h2>Interactive Map</h2>
+  <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
+  <div id="map" style="height: 600px; width: 100%; border-radius: 8px;"></div>
+</div>
 
-</body>
-</html>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const map = L.map('map').setView([43.073, -89.401], 10);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+</script>
 
