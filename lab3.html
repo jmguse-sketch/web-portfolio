@@ -69,20 +69,59 @@
 
   <p>Moving between scales changes what is legible. What appears as a clear pattern from above becomes a sequence of specific experiences at street level. Both views are necessary to understand the place.</p>
 <div class="map-section">
-  <h2>Interactive Tileset</h2>
-  <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
-  <div id="map" style="height: 600px; width: 100%; border-radius: 8px;"></div>
-</div>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 3 – Interactive Map</title>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; line-height: 1.6; }
+    #map { height: 600px; width: 100%; border-radius: 8px; margin-top: 1rem; }
+    .caption { color: #555; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 3 – Interactive Map</title>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; line-height: 1.6; }
+    #map { height: 600px; width: 100%; border-radius: 8px; margin-top: 1rem; }
+    .caption { color: #555; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
 
-<link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet" />
-<script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
-<script>
-  mapboxgl.accessToken = 'https://api.mapbox.com/styles/v1/jmguse/cmwsiodu301hb01rw6tfa2xmj.html?title=view&access_token=pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ3ZXI2ZjAxa28yeG9kZ3ZoMTh6cnUifQ.ytgWYG-Fi6M6trVmXR9wTQ&zoomwheel=true&fresh=true#5.23/36.493/-96.513
-const map = new mapboxgl.Map({
-    container: 'map',
-    style: 'mapbox://styles/jmguse/cmwsiodu301hb01rw6tfa2xmj',
-    center: [-89.401, 43.073],
-    zoom: 10
-  });
-</script>
+  <h1>Lab 3: Interactive Tileset</h1>
+  <p>This page displays a custom Mapbox style. Zoom and pan to explore the data.</p>
+
+  <div class="map-section">
+    <h2>Interactive Tileset</h2>
+    <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
+    <div id="map"></div>
+  </div>
+
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
+  <script>
+    mapboxgl.accessToken = 'pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ3ZXI2ZjAxa28yeG9kZ3ZoMTh6cnUifQ.ytgWYG-Fi6M6trVmXR9wTQ';
+
+    const map = new mapboxgl.Map({
+      container: 'map',
+      style: 'mapbox://styles/jmguse/cmwsiodu301hb01rw6tfa2xmj',
+      center: [-89.401, 43.073],
+      zoom: 10
+    });
+
+    map.addControl(new mapboxgl.NavigationControl());
+  </script>
+
+</body>
+</html>
   
+</html>
