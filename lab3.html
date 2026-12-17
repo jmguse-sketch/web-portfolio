@@ -68,9 +68,7 @@
   <p class="caption">Milwaukee</p>
 
   <p>Moving between scales changes what is legible. What appears as a clear pattern from above becomes a sequence of specific experiences at street level. Both views are necessary to understand the place.</p>
-
-  <div class="map-section">
-  <div class="map-section">
+<div class="map-section">
   <h2>Interactive Tileset</h2>
   <p class="caption">Zoom in and out to examine how roads, water, buildings, and land cover change across scales.</p>
   <div id="map" style="height: 600px; width: 100%; border-radius: 8px;"></div>
@@ -79,11 +77,12 @@
 <link href="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.css" rel="stylesheet" />
 <script src="https://api.mapbox.com/mapbox-gl-js/v3.6.0/mapbox-gl.js"></script>
 <script>
-  mapboxgl.accessToken = 'pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ4MWk3NjAxMHMyem9xYWMwajE1c2oifQ.vShGYQyIrLrTELAeyshO0A';
-  const map = new mapboxgl.Map({
+  mapboxgl.accessToken = 'https://api.mapbox.com/styles/v1/jmguse/cmwsiodu301hb01rw6tfa2xmj.html?title=view&access_token=pk.eyJ1Ijoiam1ndXNlIiwiYSI6ImNteHJ3ZXI2ZjAxa28yeG9kZ3ZoMTh6cnUifQ.ytgWYG-Fi6M6trVmXR9wTQ&zoomwheel=true&fresh=true#5.23/36.493/-96.513
+const map = new mapboxgl.Map({
     container: 'map',
-    style: 'mapbox://styles/mapbox/streets-v12',
+    style: 'mapbox://styles/jmguse/cmwsiodu301hb01rw6tfa2xmj',
     center: [-89.401, 43.073],
     zoom: 10
   });
 </script>
+  
